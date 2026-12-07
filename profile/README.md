@@ -10,4 +10,12 @@ Espalio 的發行套件（https://github.com/Espalio/espalio-releases）以下�
 | 主鑰（日常發版） | ed25519:a7a0ba9587f47974 | d921755f91df8a9c34d857de11da2b1b16ed41bb0b3cc745cedcf53c1005facd |
 | 備援鑰（緊急換鑰） | ed25519:eb7d4bfd63a63398 | 63685261782a510bc6a2d7855100da604e807bbb70ddf55623393bdbbbf3543b |
 
-最後更新：2026-12-02
+## 安裝檔 SHA-256
+
+從 https://github.com/Espalio/espalio-releases/releases 下載安裝檔後，請核對 SHA-256 與下表相同（PowerShell：`Get-FileHash -Algorithm SHA256 <檔案>`）。
+
+| 版本 | 檔案 | SHA-256 |
+|---|---|---|
+| 0.1.14 | espalio-setup-0.1.14.exe | 85d3eb2058756c8be8fd5865bd72b0651a4fabbc591b34911285dc1e435fbc81 |
+
+最後更新：2026-12-07
