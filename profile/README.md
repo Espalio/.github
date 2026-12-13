@@ -2,7 +2,7 @@
 
 ## 發行簽章公鑰指紋
 
-Espalio 的發行套件（https://github.com/Espalio/espalio-releases）以下列 ed25519 金鑰簽章。
+Espalio 的發行套件（ https://github.com/Espalio/espalio-releases ）以下列 ed25519 金鑰簽章。
 安裝前請核對安裝程式顯示的 key id 與此處相同。
 
 | 用途 | key id | 公鑰（hex） |
