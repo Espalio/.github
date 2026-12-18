@@ -16,6 +16,7 @@ Espalio 的發行套件（ https://github.com/Espalio/espalio-releases ）以下
 
 | 版本 | 檔案 | SHA-256 |
 |---|---|---|
+| 0.1.21 | espalio-setup-0.1.21.exe | 6b87d1b960e4c8c55d4312ae67f6e01762eb92646c19cda29a4d91c0970dbb7a |
 | 0.1.20 | espalio-setup-0.1.20.exe | dbe8a6d4786722f7a0c8def0d3f20387a46e78049afccea159ae9a65862b3012 |
 | 0.1.19 | espalio-setup-0.1.19.exe | ec1b5268ff958202e88831ba412098d0e10878e2196de54f77dabb2f6bbf023c |
 | 0.1.18 | espalio-setup-0.1.18.exe | c83fcc64fa3ef19fcfd71b8acfb7bbd34c80d4525d194be05dd2b4b9c95afb67 |
